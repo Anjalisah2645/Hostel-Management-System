@@ -1,2 +1,16 @@
-# Hostel-Management-System
-Hostel Management System is a database project designed to manage hostel students, rooms, facilities, and related information efficiently. The project uses EER modeling, relational schema design, SQL tables, integrity constraints, and database operations to provide a structured and organized hostel management solution.
+# Hostel Management System
+
+This project is a database management system designed
+to manage hostel-related information efficiently.
+
+## Technologies Used
+- MySQL
+- EER Model
+- SQL
+
+## Project Features
+- Student management
+- Room management
+- Hostel management
+- Fee management
+- Database constraints
